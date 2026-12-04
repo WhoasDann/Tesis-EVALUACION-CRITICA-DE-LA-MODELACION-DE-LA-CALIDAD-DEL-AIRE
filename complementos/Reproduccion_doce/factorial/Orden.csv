@@ -1,0 +1,193 @@
+temporada,fraccion,receptor_a,receptor_b,escenario,invierte_media,dias_invertidos
+VERANO,MP10,Los Bronces,Piedra Carvajal,T_MINUS,False,0
+VERANO,MP10,Los Bronces,Piedra Carvajal,T_PLUS,False,0
+VERANO,MP10,Los Bronces,Piedra Carvajal,WS_MINUS,False,0
+VERANO,MP10,Los Bronces,Piedra Carvajal,WS_PLUS,False,0
+VERANO,MP10,Los Bronces,Piedra Carvajal,T_MINUS_WS_MINUS,False,0
+VERANO,MP10,Los Bronces,Piedra Carvajal,T_MINUS_WS_PLUS,False,0
+VERANO,MP10,Los Bronces,Piedra Carvajal,T_PLUS_WS_MINUS,False,0
+VERANO,MP10,Los Bronces,Piedra Carvajal,T_PLUS_WS_PLUS,False,0
+VERANO,MP10,Los Bronces,Sulfatos,T_MINUS,False,0
+VERANO,MP10,Los Bronces,Sulfatos,T_PLUS,False,0
+VERANO,MP10,Los Bronces,Sulfatos,WS_MINUS,False,0
+VERANO,MP10,Los Bronces,Sulfatos,WS_PLUS,False,0
+VERANO,MP10,Los Bronces,Sulfatos,T_MINUS_WS_MINUS,False,0
+VERANO,MP10,Los Bronces,Sulfatos,T_MINUS_WS_PLUS,False,0
+VERANO,MP10,Los Bronces,Sulfatos,T_PLUS_WS_MINUS,False,0
+VERANO,MP10,Los Bronces,Sulfatos,T_PLUS_WS_PLUS,False,0
+VERANO,MP10,Los Bronces,La Paloma,T_MINUS,False,0
+VERANO,MP10,Los Bronces,La Paloma,T_PLUS,False,0
+VERANO,MP10,Los Bronces,La Paloma,WS_MINUS,False,0
+VERANO,MP10,Los Bronces,La Paloma,WS_PLUS,False,0
+VERANO,MP10,Los Bronces,La Paloma,T_MINUS_WS_MINUS,False,0
+VERANO,MP10,Los Bronces,La Paloma,T_MINUS_WS_PLUS,False,0
+VERANO,MP10,Los Bronces,La Paloma,T_PLUS_WS_MINUS,False,0
+VERANO,MP10,Los Bronces,La Paloma,T_PLUS_WS_PLUS,False,0
+VERANO,MP10,Piedra Carvajal,Sulfatos,T_MINUS,False,0
+VERANO,MP10,Piedra Carvajal,Sulfatos,T_PLUS,False,0
+VERANO,MP10,Piedra Carvajal,Sulfatos,WS_MINUS,False,6
+VERANO,MP10,Piedra Carvajal,Sulfatos,WS_PLUS,False,5
+VERANO,MP10,Piedra Carvajal,Sulfatos,T_MINUS_WS_MINUS,False,6
+VERANO,MP10,Piedra Carvajal,Sulfatos,T_MINUS_WS_PLUS,False,5
+VERANO,MP10,Piedra Carvajal,Sulfatos,T_PLUS_WS_MINUS,False,6
+VERANO,MP10,Piedra Carvajal,Sulfatos,T_PLUS_WS_PLUS,False,6
+VERANO,MP10,Piedra Carvajal,La Paloma,T_MINUS,False,0
+VERANO,MP10,Piedra Carvajal,La Paloma,T_PLUS,False,0
+VERANO,MP10,Piedra Carvajal,La Paloma,WS_MINUS,False,9
+VERANO,MP10,Piedra Carvajal,La Paloma,WS_PLUS,False,8
+VERANO,MP10,Piedra Carvajal,La Paloma,T_MINUS_WS_MINUS,False,9
+VERANO,MP10,Piedra Carvajal,La Paloma,T_MINUS_WS_PLUS,False,7
+VERANO,MP10,Piedra Carvajal,La Paloma,T_PLUS_WS_MINUS,False,9
+VERANO,MP10,Piedra Carvajal,La Paloma,T_PLUS_WS_PLUS,False,8
+VERANO,MP10,Sulfatos,La Paloma,T_MINUS,False,2
+VERANO,MP10,Sulfatos,La Paloma,T_PLUS,False,1
+VERANO,MP10,Sulfatos,La Paloma,WS_MINUS,False,7
+VERANO,MP10,Sulfatos,La Paloma,WS_PLUS,False,5
+VERANO,MP10,Sulfatos,La Paloma,T_MINUS_WS_MINUS,False,8
+VERANO,MP10,Sulfatos,La Paloma,T_MINUS_WS_PLUS,False,0
+VERANO,MP10,Sulfatos,La Paloma,T_PLUS_WS_MINUS,False,7
+VERANO,MP10,Sulfatos,La Paloma,T_PLUS_WS_PLUS,False,8
+VERANO,MP25,Los Bronces,Piedra Carvajal,T_MINUS,False,0
+VERANO,MP25,Los Bronces,Piedra Carvajal,T_PLUS,False,0
+VERANO,MP25,Los Bronces,Piedra Carvajal,WS_MINUS,False,0
+VERANO,MP25,Los Bronces,Piedra Carvajal,WS_PLUS,False,0
+VERANO,MP25,Los Bronces,Piedra Carvajal,T_MINUS_WS_MINUS,False,0
+VERANO,MP25,Los Bronces,Piedra Carvajal,T_MINUS_WS_PLUS,False,0
+VERANO,MP25,Los Bronces,Piedra Carvajal,T_PLUS_WS_MINUS,False,0
+VERANO,MP25,Los Bronces,Piedra Carvajal,T_PLUS_WS_PLUS,False,0
+VERANO,MP25,Los Bronces,Sulfatos,T_MINUS,False,0
+VERANO,MP25,Los Bronces,Sulfatos,T_PLUS,False,0
+VERANO,MP25,Los Bronces,Sulfatos,WS_MINUS,False,0
+VERANO,MP25,Los Bronces,Sulfatos,WS_PLUS,False,0
+VERANO,MP25,Los Bronces,Sulfatos,T_MINUS_WS_MINUS,False,0
+VERANO,MP25,Los Bronces,Sulfatos,T_MINUS_WS_PLUS,False,0
+VERANO,MP25,Los Bronces,Sulfatos,T_PLUS_WS_MINUS,False,0
+VERANO,MP25,Los Bronces,Sulfatos,T_PLUS_WS_PLUS,False,0
+VERANO,MP25,Los Bronces,La Paloma,T_MINUS,False,0
+VERANO,MP25,Los Bronces,La Paloma,T_PLUS,False,0
+VERANO,MP25,Los Bronces,La Paloma,WS_MINUS,False,0
+VERANO,MP25,Los Bronces,La Paloma,WS_PLUS,False,0
+VERANO,MP25,Los Bronces,La Paloma,T_MINUS_WS_MINUS,False,0
+VERANO,MP25,Los Bronces,La Paloma,T_MINUS_WS_PLUS,False,0
+VERANO,MP25,Los Bronces,La Paloma,T_PLUS_WS_MINUS,False,0
+VERANO,MP25,Los Bronces,La Paloma,T_PLUS_WS_PLUS,False,0
+VERANO,MP25,Piedra Carvajal,Sulfatos,T_MINUS,False,0
+VERANO,MP25,Piedra Carvajal,Sulfatos,T_PLUS,False,0
+VERANO,MP25,Piedra Carvajal,Sulfatos,WS_MINUS,False,6
+VERANO,MP25,Piedra Carvajal,Sulfatos,WS_PLUS,False,5
+VERANO,MP25,Piedra Carvajal,Sulfatos,T_MINUS_WS_MINUS,False,6
+VERANO,MP25,Piedra Carvajal,Sulfatos,T_MINUS_WS_PLUS,False,5
+VERANO,MP25,Piedra Carvajal,Sulfatos,T_PLUS_WS_MINUS,False,6
+VERANO,MP25,Piedra Carvajal,Sulfatos,T_PLUS_WS_PLUS,False,6
+VERANO,MP25,Piedra Carvajal,La Paloma,T_MINUS,False,0
+VERANO,MP25,Piedra Carvajal,La Paloma,T_PLUS,False,0
+VERANO,MP25,Piedra Carvajal,La Paloma,WS_MINUS,False,9
+VERANO,MP25,Piedra Carvajal,La Paloma,WS_PLUS,False,8
+VERANO,MP25,Piedra Carvajal,La Paloma,T_MINUS_WS_MINUS,False,9
+VERANO,MP25,Piedra Carvajal,La Paloma,T_MINUS_WS_PLUS,False,7
+VERANO,MP25,Piedra Carvajal,La Paloma,T_PLUS_WS_MINUS,False,9
+VERANO,MP25,Piedra Carvajal,La Paloma,T_PLUS_WS_PLUS,False,8
+VERANO,MP25,Sulfatos,La Paloma,T_MINUS,False,2
+VERANO,MP25,Sulfatos,La Paloma,T_PLUS,False,1
+VERANO,MP25,Sulfatos,La Paloma,WS_MINUS,False,7
+VERANO,MP25,Sulfatos,La Paloma,WS_PLUS,False,5
+VERANO,MP25,Sulfatos,La Paloma,T_MINUS_WS_MINUS,False,8
+VERANO,MP25,Sulfatos,La Paloma,T_MINUS_WS_PLUS,False,0
+VERANO,MP25,Sulfatos,La Paloma,T_PLUS_WS_MINUS,False,7
+VERANO,MP25,Sulfatos,La Paloma,T_PLUS_WS_PLUS,False,8
+INVIERNO,MP10,Los Bronces,Piedra Carvajal,T_MINUS,False,0
+INVIERNO,MP10,Los Bronces,Piedra Carvajal,T_PLUS,False,0
+INVIERNO,MP10,Los Bronces,Piedra Carvajal,WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,Piedra Carvajal,WS_PLUS,False,0
+INVIERNO,MP10,Los Bronces,Piedra Carvajal,T_MINUS_WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,Piedra Carvajal,T_MINUS_WS_PLUS,False,0
+INVIERNO,MP10,Los Bronces,Piedra Carvajal,T_PLUS_WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,Piedra Carvajal,T_PLUS_WS_PLUS,False,0
+INVIERNO,MP10,Los Bronces,Sulfatos,T_MINUS,False,0
+INVIERNO,MP10,Los Bronces,Sulfatos,T_PLUS,False,0
+INVIERNO,MP10,Los Bronces,Sulfatos,WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,Sulfatos,WS_PLUS,False,0
+INVIERNO,MP10,Los Bronces,Sulfatos,T_MINUS_WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,Sulfatos,T_MINUS_WS_PLUS,False,0
+INVIERNO,MP10,Los Bronces,Sulfatos,T_PLUS_WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,Sulfatos,T_PLUS_WS_PLUS,False,0
+INVIERNO,MP10,Los Bronces,La Paloma,T_MINUS,False,0
+INVIERNO,MP10,Los Bronces,La Paloma,T_PLUS,False,0
+INVIERNO,MP10,Los Bronces,La Paloma,WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,La Paloma,WS_PLUS,False,0
+INVIERNO,MP10,Los Bronces,La Paloma,T_MINUS_WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,La Paloma,T_MINUS_WS_PLUS,False,0
+INVIERNO,MP10,Los Bronces,La Paloma,T_PLUS_WS_MINUS,False,0
+INVIERNO,MP10,Los Bronces,La Paloma,T_PLUS_WS_PLUS,False,0
+INVIERNO,MP10,Piedra Carvajal,Sulfatos,T_MINUS,False,0
+INVIERNO,MP10,Piedra Carvajal,Sulfatos,T_PLUS,False,0
+INVIERNO,MP10,Piedra Carvajal,Sulfatos,WS_MINUS,False,2
+INVIERNO,MP10,Piedra Carvajal,Sulfatos,WS_PLUS,False,2
+INVIERNO,MP10,Piedra Carvajal,Sulfatos,T_MINUS_WS_MINUS,False,2
+INVIERNO,MP10,Piedra Carvajal,Sulfatos,T_MINUS_WS_PLUS,False,2
+INVIERNO,MP10,Piedra Carvajal,Sulfatos,T_PLUS_WS_MINUS,False,2
+INVIERNO,MP10,Piedra Carvajal,Sulfatos,T_PLUS_WS_PLUS,False,2
+INVIERNO,MP10,Piedra Carvajal,La Paloma,T_MINUS,False,0
+INVIERNO,MP10,Piedra Carvajal,La Paloma,T_PLUS,False,0
+INVIERNO,MP10,Piedra Carvajal,La Paloma,WS_MINUS,False,3
+INVIERNO,MP10,Piedra Carvajal,La Paloma,WS_PLUS,False,6
+INVIERNO,MP10,Piedra Carvajal,La Paloma,T_MINUS_WS_MINUS,False,3
+INVIERNO,MP10,Piedra Carvajal,La Paloma,T_MINUS_WS_PLUS,False,5
+INVIERNO,MP10,Piedra Carvajal,La Paloma,T_PLUS_WS_MINUS,False,3
+INVIERNO,MP10,Piedra Carvajal,La Paloma,T_PLUS_WS_PLUS,False,6
+INVIERNO,MP10,Sulfatos,La Paloma,T_MINUS,False,4
+INVIERNO,MP10,Sulfatos,La Paloma,T_PLUS,False,2
+INVIERNO,MP10,Sulfatos,La Paloma,WS_MINUS,False,4
+INVIERNO,MP10,Sulfatos,La Paloma,WS_PLUS,False,7
+INVIERNO,MP10,Sulfatos,La Paloma,T_MINUS_WS_MINUS,False,3
+INVIERNO,MP10,Sulfatos,La Paloma,T_MINUS_WS_PLUS,False,6
+INVIERNO,MP10,Sulfatos,La Paloma,T_PLUS_WS_MINUS,False,3
+INVIERNO,MP10,Sulfatos,La Paloma,T_PLUS_WS_PLUS,False,8
+INVIERNO,MP25,Los Bronces,Piedra Carvajal,T_MINUS,False,0
+INVIERNO,MP25,Los Bronces,Piedra Carvajal,T_PLUS,False,0
+INVIERNO,MP25,Los Bronces,Piedra Carvajal,WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,Piedra Carvajal,WS_PLUS,False,0
+INVIERNO,MP25,Los Bronces,Piedra Carvajal,T_MINUS_WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,Piedra Carvajal,T_MINUS_WS_PLUS,False,0
+INVIERNO,MP25,Los Bronces,Piedra Carvajal,T_PLUS_WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,Piedra Carvajal,T_PLUS_WS_PLUS,False,0
+INVIERNO,MP25,Los Bronces,Sulfatos,T_MINUS,False,0
+INVIERNO,MP25,Los Bronces,Sulfatos,T_PLUS,False,0
+INVIERNO,MP25,Los Bronces,Sulfatos,WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,Sulfatos,WS_PLUS,False,0
+INVIERNO,MP25,Los Bronces,Sulfatos,T_MINUS_WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,Sulfatos,T_MINUS_WS_PLUS,False,0
+INVIERNO,MP25,Los Bronces,Sulfatos,T_PLUS_WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,Sulfatos,T_PLUS_WS_PLUS,False,0
+INVIERNO,MP25,Los Bronces,La Paloma,T_MINUS,False,0
+INVIERNO,MP25,Los Bronces,La Paloma,T_PLUS,False,0
+INVIERNO,MP25,Los Bronces,La Paloma,WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,La Paloma,WS_PLUS,False,0
+INVIERNO,MP25,Los Bronces,La Paloma,T_MINUS_WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,La Paloma,T_MINUS_WS_PLUS,False,0
+INVIERNO,MP25,Los Bronces,La Paloma,T_PLUS_WS_MINUS,False,0
+INVIERNO,MP25,Los Bronces,La Paloma,T_PLUS_WS_PLUS,False,0
+INVIERNO,MP25,Piedra Carvajal,Sulfatos,T_MINUS,False,0
+INVIERNO,MP25,Piedra Carvajal,Sulfatos,T_PLUS,False,0
+INVIERNO,MP25,Piedra Carvajal,Sulfatos,WS_MINUS,False,2
+INVIERNO,MP25,Piedra Carvajal,Sulfatos,WS_PLUS,False,2
+INVIERNO,MP25,Piedra Carvajal,Sulfatos,T_MINUS_WS_MINUS,False,2
+INVIERNO,MP25,Piedra Carvajal,Sulfatos,T_MINUS_WS_PLUS,False,2
+INVIERNO,MP25,Piedra Carvajal,Sulfatos,T_PLUS_WS_MINUS,False,2
+INVIERNO,MP25,Piedra Carvajal,Sulfatos,T_PLUS_WS_PLUS,False,2
+INVIERNO,MP25,Piedra Carvajal,La Paloma,T_MINUS,False,0
+INVIERNO,MP25,Piedra Carvajal,La Paloma,T_PLUS,False,0
+INVIERNO,MP25,Piedra Carvajal,La Paloma,WS_MINUS,False,3
+INVIERNO,MP25,Piedra Carvajal,La Paloma,WS_PLUS,False,6
+INVIERNO,MP25,Piedra Carvajal,La Paloma,T_MINUS_WS_MINUS,False,3
+INVIERNO,MP25,Piedra Carvajal,La Paloma,T_MINUS_WS_PLUS,False,5
+INVIERNO,MP25,Piedra Carvajal,La Paloma,T_PLUS_WS_MINUS,False,3
+INVIERNO,MP25,Piedra Carvajal,La Paloma,T_PLUS_WS_PLUS,False,6
+INVIERNO,MP25,Sulfatos,La Paloma,T_MINUS,False,4
+INVIERNO,MP25,Sulfatos,La Paloma,T_PLUS,False,2
+INVIERNO,MP25,Sulfatos,La Paloma,WS_MINUS,False,4
+INVIERNO,MP25,Sulfatos,La Paloma,WS_PLUS,False,7
+INVIERNO,MP25,Sulfatos,La Paloma,T_MINUS_WS_MINUS,False,3
+INVIERNO,MP25,Sulfatos,La Paloma,T_MINUS_WS_PLUS,False,5
+INVIERNO,MP25,Sulfatos,La Paloma,T_PLUS_WS_MINUS,False,3
+INVIERNO,MP25,Sulfatos,La Paloma,T_PLUS_WS_PLUS,False,8

@@ -1,9 +1,24 @@
-# Manuscrito vigente
+# Manuscrito del 4 de diciembre de 2026
 
-La [tesis en PDF](Tesis_2026-11-26.pdf) y sus [fuentes LaTeX](Fuentes_LaTeX_2026-11-26.zip) corresponden a los originales vigentes cotejados el 26 de noviembre de 2026. `Version.json` registra sus huellas SHA-256. El archivo principal es `main.tex`; se conservan también archivos de etapas anteriores que no necesariamente están incluidos en él.
+**Sensibilidad del aporte vial de MP10 y MP2,5 a perturbaciones meteorológicas en terreno cordillerano: el caso Los Bronces Integrado**
 
-La versión incorpora doce configuraciones, ajuste escalar y vectorial del viento, normalización exploratoria de MP10, diagnóstico meteorológico estacional, alcances, trabajo futuro y declaración de uso de IA. La organización vigente utiliza preguntas de investigación y cuatro objetivos; las antiguas denominaciones H1/H2 se conservan solo como procedencia de controles históricos.
+- [Tesis en PDF, 81 páginas](Tesis_2026-12-04.pdf)
+- [Fuentes LaTeX y figuras](Fuentes_LaTeX_2026-12-04.zip)
+- [Huellas SHA-256 de los archivos](Version.json)
 
-Para compilar las fuentes se requiere una distribución LaTeX con los paquetes de la plantilla. Desde la carpeta extraída se ejecutan `pdflatex main.tex`, `bibtex main` y las pasadas adicionales de `pdflatex main.tex` necesarias para estabilizar las referencias. El PDF distribuido es el cotejado; no representa aprobación académica ni validación normativa.
+El escrito corresponde a la versión preparada para revisión académica. La portada consigna la comisión por confirmar. El análisis principal compara nueve configuraciones de temperatura y rapidez. El anexo J examina tres variantes adicionales con inversión del viento.
 
-Los resultados finales se recalculan con [Reproduccion_doce](../complementos/Reproduccion_doce/README.md). Los nuevos recuentos y ciclos se reproducen con [Analisis_actual](../complementos/Analisis_actual/README.md).
+## Compilación
+
+Tras extraer el ZIP, se ejecuta la siguiente secuencia en la carpeta de main.tex con los paquetes LaTeX de la plantilla.
+
+~~~sh
+pdflatex -halt-on-error main.tex
+bibtex main
+pdflatex -halt-on-error main.tex
+pdflatex -halt-on-error main.tex
+~~~
+
+La plantilla imprime la fecha local de compilación. La huella de Version.json identifica el PDF distribuido. La copia pública de las fuentes omite un comentario de trabajo de la portada sobre la comisión.
+
+El [procedimiento de reproducción](../README.md) parte de las salidas horarias archivadas. La [edición del 26 de noviembre](https://github.com/WhoasDann/Tesis-EVALUACION-CRITICA-DE-LA-MODELACION-DE-LA-CALIDAD-DEL-AIRE/tree/c9af554841e378c8deabb331b354be660ce6b733/tesis) presenta el conjunto ampliado de doce configuraciones.

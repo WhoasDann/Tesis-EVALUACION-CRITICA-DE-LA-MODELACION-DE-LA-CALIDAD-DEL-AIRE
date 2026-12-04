@@ -1,4 +1,8 @@
-# Complemento del diseño final de doce configuraciones
+# Indicadores del factorial y del ensayo complementario
+
+El capítulo de resultados utiliza nueve configuraciones escalares. Para reconstruir sus indicadores se ejecuta primero reproducir.py y, sobre las medias diarias resultantes, factorial.py. Los [comandos de la raíz](../../README.md) permiten ejecutar ambas etapas. Se obtienen 144 medias, 16 selecciones por receptor, temporada y fracción, 64 contrastes de interacción y 192 comparaciones por pareja. La fecha y BASE del mismo día acompañan a cada máximo.
+
+## Salidas del programa de doce configuraciones
 
 Este paquete reproduce los indicadores de la campaña final de 4368 casos a partir de las concentraciones horarias comunes archivadas para un panel de 40 receptores. El programa comprueba los resultados de Los Bronces, Piedra Carvajal, Sulfatos y La Paloma. La carpeta reúne los datos horarios, el código, las dependencias y las tablas de referencia.
 

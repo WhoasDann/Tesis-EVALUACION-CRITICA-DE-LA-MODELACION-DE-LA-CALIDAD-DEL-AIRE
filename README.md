@@ -1,62 +1,53 @@
-# Evaluación crítica de la modelación de la calidad del aire
+# Sensibilidad del aporte vial de MP10 y MP2,5 a perturbaciones meteorológicas en terreno cordillerano
 
-**Estado cotejado: 26 de noviembre de 2026.** Este repositorio acompaña la tesis sobre el aporte vial seleccionado de Los Bronces Integrado. El diseño vigente comprende **4368 casos, doce configuraciones, MP10 y MP2,5**, con un panel fijo de 40 receptores y análisis destacado en Los Bronces, Piedra Carvajal, Sulfatos y un punto del glaciar La Paloma.
+**Caso Los Bronces Integrado · Edición verificada del 4 de diciembre de 2026**
 
-## Versión vigente y acceso directo
+[Leer la tesis en PDF](tesis/Tesis_2026-12-04.pdf) · [Descargar las fuentes LaTeX y figuras](tesis/Fuentes_LaTeX_2026-12-04.zip) · [Ver el método](METODO.md)
 
-- [Tesis actual en PDF](tesis/Tesis_2026-11-26.pdf), [fuentes LaTeX](tesis/Fuentes_LaTeX_2026-11-26.zip) y [trazabilidad del manuscrito](tesis/README.md).
-- [Reproducción de las medias, máximos, interacciones y orden entre receptores](complementos/Reproduccion_doce/README.md).
-- [Normalización exploratoria de MP10, recuentos y ciclos meteorológicos](complementos/Analisis_actual/README.md).
-- [Método, procedencia y límites de reproducción](METODO.md).
-- [Antecedentes y controles históricos](complementos/README.md).
+La tesis estudia cómo cambian las concentraciones aportadas por 873 arcos viales al variar la temperatura y la rapidez del viento. La cadena WRF–MMIF–AERMET–AERMOD mantiene las emisiones fijas. Se destacan cuatro receptores del panel de 40 puntos: Los Bronces, Piedra Carvajal, Sulfatos y La Paloma.
 
-Los programas y datos antiguos de la raíz se conservan para reproducir campañas previas. **El comando raíz `python reproducir.py medias ...` calcula la campaña histórica de 3314 casos; no la campaña final.**
+## Diseño y resultados
 
-## Reproducir los resultados finales
+| Análisis | Configuraciones | Casos diarios |
+|---|---|---:|
+| Capítulo de resultados | BASE, cuatro ajustes individuales de ±1 desviación estándar de temperatura o rapidez y cuatro combinaciones. La rapidez mínima es cero y se conserva la dirección | 3276 |
+| Ensayo complementario del anexo J | Tres variantes que invierten el sentido del viento cuando la resta de rapidez cruza cero. El sufijo del archivo es _INV | 1092 |
 
-Se requiere descargar o clonar el repositorio completo y ejecutar desde su raíz. Las dependencias fijadas requieren Python 3.11 o posterior; el entorno ensayado fue Python 3.13.9.
+Los 4368 casos cubren dos fracciones y 182 fechas de ejecución. La comparación diaria utiliza las mismas **86 fechas estivales y 90 invernales** con 24 horas válidas. Las amplitudes se calculan con registros horarios observados de Piedra Carvajal. En verano e invierno, respectivamente, son 3,3 y 4,7 °C para temperatura y 1,9 y 3,2 m/s para rapidez.
 
-```sh
+Al reducir solo la rapidez, la media del aporte de MP10 en Los Bronces aumentó **82,6 % en verano y 183,7 % en invierno**. El máximo diario invernal del factorial fue **1636,9 µg/m³ el 13 de septiembre**. Al incorporar las variantes del anexo J, el máximo pasó a **1697,8 µg/m³ el 17 de julio**. En Piedra Carvajal, la mayor media invernal se obtuvo con calentamiento y menor rapidez, y el máximo diario con enfriamiento y menor rapidez. Las comparaciones describen sensibilidad del aporte vial.
+
+## Reproducción desde la raíz del repositorio
+
+Se requiere Python 3.11 o posterior con las dependencias indicadas. El primer programa comprueba las huellas de las salidas horarias y reconstruye los promedios por fecha civil. El segundo selecciona las nueve configuraciones escalares antes de calcular las medias, los máximos diarios, sus referencias BASE pareadas, el abatimiento equivalente, las interacciones y los cambios de orden.
+
+~~~sh
 python -m pip install -r complementos/Reproduccion_doce/requirements.txt
-python complementos/Reproduccion_doce/reproducir.py salida_final
+python complementos/Reproduccion_doce/reproducir.py salida_doce
+python complementos/Reproduccion_doce/factorial.py salida_doce/Diarios_cuatro_receptores.csv.gz salida_factorial
+~~~
+
+La [tabla de selección por receptor](complementos/Reproduccion_doce/factorial/Seleccion.csv) permite consultar los resultados de ambas fracciones. Las tablas principales quedan en **salida_factorial**. La selección entre las doce configuraciones queda en **salida_doce**. Cada salida utiliza un directorio nuevo. Los diagnósticos meteorológicos y la conversión exploratoria de MP10 se calculan con los siguientes comandos.
+
+~~~sh
 python -m pip install -r complementos/Analisis_actual/requirements.txt
 python complementos/Analisis_actual/amplitudes.py salida_amplitudes
-python complementos/Analisis_actual/normalizacion_mp10.py salida_normalizacion
 python complementos/Analisis_actual/meteorologia.py salida_meteorologia
-```
+python complementos/Analisis_actual/normalizacion_mp10.py salida_normalizacion
+~~~
 
-Cada destino debe ser nuevo. Se comprueban hashes y se reconstruyen **192 medias, 16 selecciones de mayor media/máximo diario, 96 contrastes de interacción y 264 comparaciones de orden estacional**. Se utilizan los mismos **86 días estivales y 90 invernales de 24 horas** para las doce configuraciones, a partir de 2150 y 2205 horas comunes por receptor. No se imputan horas ni se forman series tomando máximos horarios entre escenarios.
+Para reproducir también los [recuentos de MP10](complementos/Reproduccion_doce/factorial/Recuentos_MP10.csv) con la selección del capítulo de resultados se utiliza la tabla diaria normalizada del paso anterior.
 
-## Diseño vigente
+~~~sh
+python complementos/Reproduccion_doce/factorial.py salida_doce/Diarios_cuatro_receptores.csv.gz salida_factorial_normalizado --normalizados salida_normalizacion/Medias_diarias_MP10_normalizacion_exploratoria.csv
+~~~
 
-Las amplitudes se calculan mediante la desviación estándar muestral de registros horarios observados de temperatura y rapidez en Piedra Carvajal, por temporada, admitiendo días con al menos 18 registros conjuntos válidos. No son desviaciones de las discrepancias con WRF ni de medias diarias. Se emplean 2153 registros estivales y 2117 invernales: σ_T = 3,3 y 4,7 °C; σ_WS = 1,9 y 3,2 m/s, respectivamente, mostradas con un decimal y conservadas con precisión completa en las corridas.
+Los programas distribuidos reproducen el posproceso desde salidas archivadas. La ejecución completa de los modelos requiere insumos meteorológicos y ejecutables externos. El cociente con una referencia de calidad del aire tiene alcance exploratorio para el aporte de los caminos seleccionados.
 
-| Grupo | Configuraciones | Casos |
-|---|---|---:|
-| Factorial escalar | BASE; BASE ± σ_T; BASE ± σ_WS; las cuatro combinaciones de signos de temperatura y rapidez | 3276 |
-| Ampliación vectorial | BASE − σ_WS⃗; BASE − σ_T − σ_WS⃗; BASE + σ_T − σ_WS⃗ | 1092 |
-| Total vigente | Doce configuraciones × 182 fechas × dos fracciones | **4368** |
+## Documentación y antecedentes
 
-Se reutilizaron 364 casos BASE compatibles y se ejecutaron 4004 nuevos; 16 controles entre plataformas se contabilizan aparte. Las ventanas corresponden al 21 de diciembre de 2016–20 de marzo de 2017 y al 21 de junio–20 de septiembre de 2017. La fecha final de verano tiene 17 horas; en invierno se trata explícitamente el cambio de hora civil.
-
-El ajuste escalar conserva la dirección y limita en cero la rapidez al restar. El ajuste vectorial usa la misma SD de rapidez, conserva el módulo absoluto del resultado firmado y gira 180° donde la resta cruza cero. En los archivos, `_INV` identifica el ajuste vectorial; no significa una inversión térmica. Las perturbaciones entran en ONSITE después de MMIF y se reprocesan con AERMET/AERMOD; WRF, emisiones y receptores permanecen fijos.
-
-## Resultados e interpretación
-
-La selección depende del receptor, la temporada y el indicador. En Los Bronces, el máximo diario MP10 fue 1352,9 µg/m³ en verano con BASE − σ_T − σ_WS y 1697,8 µg/m³ en invierno con su variante vectorial. Las diferencias frente a BASE de las mismas fechas fueron +140,2 % y +200,4 %. Las tablas del paquete contienen los resultados de los cuatro receptores y ambas fracciones.
-
-El orden de las medias estacionales se mantuvo: Los Bronces > Piedra Carvajal > La Paloma > Sulfatos; hubo cambios en días particulares. El análisis describe sensibilidad prescrita, sin probabilidades calibradas ni acreditación de un peor caso regulatorio.
-
-La normalización exploratoria de MP10 por receptor y hora se reproduce por separado. Sus recuentos no constituyen evaluación de cumplimiento: el aporte vial no es la concentración ambiental total, no cubre un año/trienio y conserva condiciones de representatividad y base volumétrica. Las medias anuales del titular son referencias contextuales con otros períodos, fuentes y modelo de dispersión.
-
-## Qué se distribuye y qué permanece externo
-
-Se incluyen el manuscrito vigente, sus fuentes y figuras, las salidas horarias comunes del diseño final, programas portables del posproceso, datos para los análisis nuevos y los insumos de las campañas históricas. **Todavía no se distribuyen conjuntamente todos los insumos nativos y ejecutables necesarios para repetir los 4368 casos desde los modelos.** La verificación de los indicadores finales no equivale a repetir WRF–MMIF–AERMET–AERMOD.
-
-Los datos ERA5 se documentan en [datos/era5](datos/era5/README.md); los NetCDF WRF voluminosos permanecen externos e identificados por hashes. [METODO.md](METODO.md) detalla estos niveles de reproducción.
-
-## Campañas anteriores
-
-Los 3314 casos de discrepancias y ternas son antecedentes del diseño vigente; no deben sumarse a los 4368 como si fueran un único diseño sin reutilizaciones. Sus instrucciones se conservan en [historico/README.md](historico/README.md). Las carpetas raíz `datos/aermod`, `datos/aermet`, `datos/horarios`, `resultados`, `figuras` y los programas raíz `reproducir.py` y `graficar.py` corresponden a esos antecedentes. Sus cifras de 87/90 días y nueve configuraciones no describen la comparación final de doce configuraciones.
-
-La integridad global se comprueba con `python reproducir.py verificar`, que verifica `MANIFIESTO.sha256`. Para citar una versión se debe conservar el identificador de commit descargado.
+- [Manuscrito, compilación y huellas digitales](tesis/README.md)
+- [Indicadores por escenario y receptor](complementos/Reproduccion_doce/README.md)
+- [Meteorología, amplitudes y normalización](complementos/Analisis_actual/README.md)
+- [Descarga de ERA5](datos/era5/README.md) e [inventario de salidas WRF](datos/wrf/)
+- [Controles y campañas anteriores](complementos/README.md). El programa raíz reproducir.py conserva la campaña histórica de 3314 casos y la comprobación del manifiesto global.

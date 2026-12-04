@@ -1,6 +1,6 @@
 # Método vigente, procedencia y niveles de reproducción
 
-Esta descripción corresponde al manuscrito cotejado el 26 de noviembre de 2026. El procedimiento histórico de discrepancias y ternas se conserva en [historico/METODO.md](historico/METODO.md).
+Esta descripción corresponde al manuscrito cotejado el 4 de diciembre de 2026. El procedimiento histórico de discrepancias y ternas se conserva en [historico/METODO.md](historico/METODO.md).
 
 ## Cadena y diseño actual
 
@@ -10,13 +10,13 @@ El factorial escalar cruza a,b ∈ {−1,0,+1}: T′ = T + a σ_T w_T(z); WS′ 
 
 ## Calendario y agregación
 
-Un caso es una fecha de ejecución, escenario y fracción. El diseño vigente contiene 4368 casos y 16 controles entre plataformas adicionales. Las salidas comparables incorporan 2150/2205 horas estivales/invernales por receptor. La selección diaria utiliza 86/90 fechas civiles de 24 horas comunes; la media de todas las horas de ventana es un indicador diferente. Los códigos AERMOD indican la hora de término. El calendario invernal se reconstruye desde UTC−4 fijo hacia UTC y luego `America/Santiago`.
+Un caso es una fecha de ejecución, escenario y fracción. El factorial principal comprende 3276 casos y el ensayo vectorial del anexo J agrega 1092, con un total de 4368 casos y 16 controles entre plataformas adicionales. Las salidas comparables incorporan 2150/2205 horas estivales/invernales por receptor. La selección diaria utiliza 86/90 fechas civiles de 24 horas comunes; la media de todas las horas de ventana es un indicador diferente. Los códigos AERMOD indican la hora de término. El calendario invernal se reconstruye desde UTC−4 fijo hacia UTC y luego `America/Santiago`.
 
-Se agregan las horas de cada escenario antes de seleccionar su máximo diario o media estacional. El efecto conjunto se calcula como J_combinado − J_T − J_WS + J_BASE, sobre las mismas fechas y con el mismo operador de viento. Se conservan aumentos y disminuciones. Los 264 contrastes de orden estacional no invierten el orden de las medias; los ejemplos diarios se interpretan por separado.
+Se agregan las horas de cada escenario antes de seleccionar su máximo diario o media estacional. El efecto conjunto se calcula como J_combinado − J_T − J_WS + J_BASE, sobre las mismas fechas y con el mismo operador de viento. Se conservan aumentos y disminuciones. En el factorial, seis parejas de receptores, ocho alternativas, dos temporadas y dos fracciones generan 192 contrastes de orden estacional. El orden de las medias se conserva en todos ellos, aunque cambia en días particulares. La comparación ampliada con las tres variantes vectoriales comprende 264 contrastes.
 
 ## Análisis incorporados al manuscrito
 
-La [normalización exploratoria](complementos/Analisis_actual/README.md) usa presión superficial y temperatura WRF por receptor y fin de intervalo, comunes a los escenarios: C_N,h = C_h (101325/P_h) ((T2_h+273,15)/298,15). Se normaliza cada hora antes de promediar. Los recuentos del manuscrito se reproducen con datos y comprobaciones explícitas; no representan cumplimiento normativo ni concentración ambiental total.
+La [normalización exploratoria](complementos/Analisis_actual/README.md) usa presión superficial y temperatura WRF por receptor y fin de intervalo, comunes a los escenarios: C_N,h = C_h (101325/P_h) ((T2_h+273,15)/298,15). Se normaliza cada hora antes de promediar. El archivo diario normalizado permite seleccionar las mismas nueve columnas del factorial para comparar BASE con el escenario de mayor media en cada receptor. Los recuentos por encima de la referencia describen el aporte vial y no representan cumplimiento normativo ni concentración ambiental total.
 
 Los ciclos diarios se calculan desde los pares archivados de observaciones y WRF. El muestreo conserva el minuto original e interpola componentes del viento antes de obtener la rapidez. Las bandas temporales 5–95 % no son probabilidades de la concentración. La extracción de humedad original se realizó desde variables WRF; el paquete portable parte de esos pares ya extraídos.
 
@@ -24,7 +24,7 @@ Los ciclos diarios se calculan desde los pares archivados de observaciones y WRF
 
 | Material | Alcance comprobable |
 |---|---|
-| `complementos/Reproduccion_doce` | Posproceso final desde concentraciones horarias comunes, con hashes y tablas de referencia |
+| `complementos/Reproduccion_doce` | Reconstrucción diaria desde datos horarios, selección de nueve configuraciones con factorial.py y contraste ampliado de doce con reproducir.py |
 | `complementos/Analisis_actual` | Normalización exploratoria, recuentos, métricas y ciclos desde factores, calendarios y pares archivados |
 | `tesis` | PDF vigente, fuentes LaTeX y figuras; copia cotejada de los originales |
 | `datos/aermod`, `datos/aermet`, programas raíz | Reconstrucción de entradas y resultados de los 3314 casos históricos, no de todos los 4368 finales |

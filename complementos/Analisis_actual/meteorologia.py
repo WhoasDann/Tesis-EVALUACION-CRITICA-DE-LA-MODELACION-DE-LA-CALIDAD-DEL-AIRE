@@ -105,7 +105,9 @@ if __name__ == "__main__":
     for season in SEASONS:
         pairs = read_pairs(season)
         plot_cycles(pairs, season)
-        direction = pairs[["Direccion_viento_grados", "WD_wrf"]].dropna()
+        valid = pairs["Velocidad_viento_m_s"].ge(1) & pairs["WS_wrf"].ge(1)
+        direction = pairs.loc[valid, ["Direccion_viento_grados", "WD_wrf"]].dropna()
+        assert len(direction) == {"verano": 2017, "invierno": 2090}[season]
         directions[season] = [direction_frequencies(direction[c]) for c in direction.columns]
         print(season, "dirección", len(direction))
 
