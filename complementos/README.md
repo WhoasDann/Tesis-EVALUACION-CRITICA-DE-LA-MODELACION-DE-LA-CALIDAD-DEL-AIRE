@@ -1,9 +1,10 @@
 # Complementos posteriores de la tesis
 
-Actualización del 4 de diciembre de 2026. La campaña inicial de 3.314 casos permanece sin cambios. Esta carpeta incorpora controles y diagnósticos posteriores, con distintos niveles de reproducción.
+Actualización del 13 de diciembre de 2026. La campaña inicial de 3.314 casos permanece sin cambios. Esta carpeta incorpora controles y diagnósticos posteriores, con distintos niveles de reproducción.
 
 | Complemento | Material incluido | Alcance de reproducción |
 |---|---|---|
+| [Verificación de la edición del 13 de diciembre](Verificacion_2026-12-13/README.md) | Programas del anexo D, datos y tablas de referencia | 27 tablas reproducidas, 298 cifras, 3276 entradas y diagnóstico del reloj |
 | [Factorial principal de nueve configuraciones y ensayo ampliado de doce](Reproduccion_doce/README.md) | Concentraciones horarias, código, manifiesto y tablas de referencia | Reproducción de los indicadores publicados para los cuatro receptores destacados |
 | [Horario y ternas](reloj/paquete/README.md) | Insumos, código, protocolo, tablas, figuras y control independiente | Ejecución portable del diagnóstico meteorológico; siete tablas y tres gráficos comprobados |
 | [Evaluación H1 y H2](evaluacion_h1_h2.zip) | Protocolos, matrices, controles numéricos, figuras y código histórico | Evidencia de 42 corridas adicionales; no incluye todos sus archivos nativos de entrada y salida |

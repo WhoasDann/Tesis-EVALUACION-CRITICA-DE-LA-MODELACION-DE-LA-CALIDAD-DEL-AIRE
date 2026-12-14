@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pandas as pd
 
+TIE_TOL = 1e-12  # µg/m³, criterio de empate entre receptores de la sección 6.6.3
 POINTS = ["Los Bronces", "Piedra Carvajal", "Sulfatos", "La Paloma"]
 TEMP = ["T_MINUS", "T_PLUS"]
 WIND = ["WS_MINUS", "WS_PLUS"]
@@ -58,10 +59,12 @@ def main():
         for a, b in combinations(POINTS, 2):
             gap = group.loc[a] - group.loc[b]
             for scenario in SCALAR[1:]:
+                tied = gap.BASE.abs().le(TIE_TOL) | gap[scenario].abs().le(TIE_TOL)
+                inverted = (gap[scenario] * gap.BASE < 0) & ~tied
                 orders.append(dict(temporada=season, fraccion=pollutant, receptor_a=a,
                                    receptor_b=b, escenario=scenario,
                                    invierte_media=bool(gap[scenario].mean()*gap.BASE.mean()<0),
-                                   dias_invertidos=int((gap[scenario]*gap.BASE<0).sum())))
+                                   dias_invertidos=int(inverted.sum()), dias_empatados=int(tied.sum())))
     tables = [("Medias", means), ("Seleccion", selection),
               ("Interacciones", interaction), ("Orden", orders)]
     if args.normalizados:

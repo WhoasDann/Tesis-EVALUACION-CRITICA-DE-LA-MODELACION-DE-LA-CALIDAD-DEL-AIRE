@@ -2,6 +2,8 @@
 
 El capítulo de resultados utiliza nueve configuraciones escalares. Para reconstruir sus indicadores se ejecuta primero reproducir.py y, sobre las medias diarias resultantes, factorial.py. Los [comandos de la raíz](../../README.md) permiten ejecutar ambas etapas. Se obtienen 144 medias, 16 selecciones por receptor, temporada y fracción, 64 contrastes de interacción y 192 comparaciones por pareja. La fecha y BASE del mismo día acompañan a cada máximo.
 
+En la tabla Orden.csv, dias_empatados cuenta las fechas en que la diferencia absoluta entre los aportes de dos receptores es menor o igual que 10⁻¹² µg/m³ en BASE o en el escenario comparado. Los cambios de signo entre diferencias que superan esta tolerancia se cuentan en dias_invertidos. El [paquete del anexo D](../Verificacion_2026-12-13/README.md) reproduce los recuentos agregados de la tabla 7.8.
+
 ## Salidas del programa de doce configuraciones
 
 Este paquete reproduce los indicadores de la campaña final de 4368 casos a partir de las concentraciones horarias comunes archivadas para un panel de 40 receptores. El programa comprueba los resultados de Los Bronces, Piedra Carvajal, Sulfatos y La Paloma. La carpeta reúne los datos horarios, el código, las dependencias y las tablas de referencia.
